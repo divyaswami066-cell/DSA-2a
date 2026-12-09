@@ -21,3 +21,5 @@ class M31a{
         }
     }
 }
+
+//Input array memory: 10,000 × 4 = 40,000 bytes (
