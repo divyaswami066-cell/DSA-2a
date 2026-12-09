@@ -17,4 +17,6 @@ class M34a {
 
         System.out.println(Arrays.toString(a));
     }
-}
+}//- Input array memory = \(10{,}000 \times 4 = 40{,}000\) bytes (approximately 40 KB).
+- Brute force additional array = \(10{,}000 \times 4 = 40{,}000\) bytes (approximately 40 KB).
+- Optimized method uses O(1) additional memory.
