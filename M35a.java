@@ -27,4 +27,4 @@ class M35a{
         }
         System.out.println("]");
     }
-}
+}/*    Input array memory = \(10{,}000 \times 4 = 40{,}000\) bytes       */
